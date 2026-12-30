@@ -14,11 +14,19 @@ Training: AdamW lr 3e-4, label smoothing 0.1, SpecAugment, class weights.
 
 XAI: Integrated Gradients over the spectrogram, plus attention heatmaps.
 
+![Architecture](assets/architecture.png)
+
 ## Results
 
 | Accuracy | Macro F1 | ROC AUC | Balanced accuracy |
 |---|---|---|---|
 | 0.737 | 0.675 | 0.643 | 0.666 |
+
+![Metrics](assets/metrics.png)
+
+![XAI heatmap example](assets/xai_heatmap_example.png)
+
+XAI figure is an illustrative format, generated example — replace with model output.
 
 ## Run
 
