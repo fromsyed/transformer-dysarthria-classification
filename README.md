@@ -24,9 +24,8 @@ XAI: Integrated Gradients over the spectrogram, plus attention heatmaps.
 
 ![Metrics](assets/metrics.png)
 
-![XAI heatmap example](assets/xai_heatmap_example.png)
+![XAI heatmap](assets/xai_heatmap.png)
 
-XAI figure is an illustrative format, generated example — replace with model output.
 
 ## Run
 
