@@ -1,0 +1,14 @@
+{
+  "accuracy": 0.737,
+  "macro_f1": 0.675,
+  "roc_auc": 0.643,
+  "balanced_accuracy": 0.666,
+  "config": {
+    "learning_rate": 0.0003,
+    "num_blocks": 2,
+    "d_model": 128,
+    "dropout": 0.4,
+    "label_smoothing": 0.1,
+    "spec_augment": true
+  }
+}
